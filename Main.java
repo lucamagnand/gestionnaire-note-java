@@ -76,10 +76,43 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        ajouterNote();
-        ajouterNote();
-        afficherNotes();
-        afficherMoyenne();
-        afficherExtremes();
+        String choix;
+
+        do {
+            System.out.println("\n1. Ajouter une note");
+            System.out.println("2. Afficher les notes");
+            System.out.println("3. Afficher la moyenne");
+            System.out.println("4. Afficher le minimum et le maximum");
+            System.out.println("0. Quitter");
+            System.out.print("Choix : ");
+
+            choix = scanner.nextLine();
+
+            switch (choix) {
+                case "1":
+                    ajouterNote();
+                    break;
+
+                case "2":
+                    afficherNotes();
+                    break;
+
+                case "3":
+                    afficherMoyenne();
+                    break;
+
+                case "4":
+                    afficherExtremes();
+                    break;
+
+                case "0":
+                    System.out.println("Au revoir !");
+                    break;
+
+                default:
+                    System.out.println("Choix invalide.");
+            }
+
+        } while (!choix.equals("0"));
     }
 }
