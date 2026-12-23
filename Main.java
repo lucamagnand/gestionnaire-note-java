@@ -52,10 +52,34 @@ public class Main {
         System.out.println("Moyenne : " + somme / nombre);
     }
 
+    static void afficherExtremes() {
+        if (nombre == 0) {
+            System.out.println("Aucune note.");
+            return;
+        }
+
+        double min = notes[0];
+        double max = notes[0];
+
+        for (int i = 1; i < nombre; i++) {
+            if (notes[i] < min) {
+                min = notes[i];
+            }
+
+            if (notes[i] > max) {
+                max = notes[i];
+            }
+        }
+
+        System.out.println("Minimum : " + min);
+        System.out.println("Maximum : " + max);
+    }
+
     public static void main(String[] args) {
         ajouterNote();
         ajouterNote();
         afficherNotes();
         afficherMoyenne();
+        afficherExtremes();
     }
 }
