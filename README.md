@@ -1,42 +1,71 @@
-\# Gestionnaire de notes
+﻿# Gestionnaire de notes
 
 
 
-\## Contexte
-
-Projet GitHub.
+## Contexte
 
 
 
-\## Objectifs
-
-Développer un programme Java simple et utiliser Git et GitHub pour suivre les étapes du développement.
+Projet réalisé dans le cadre du TP GitHub de CN3 à l'EPF.
 
 
 
-\## Fonctionnalités
-
-\- Ajouter et afficher des notes sur 20.
-
-\- Calculer la moyenne, le minimum et le maximum.
-
-\- Naviguer avec un menu interactif.
+## Objectifs
 
 
 
-\## Outils
+Développer un programme Java simple et apprendre à utiliser Git et GitHub.
+
+
+
+## Fonctionnalités
+
+
+
+- Ajouter et afficher des notes sur 20.
+
+- Calculer la moyenne, le minimum et le maximum.
+
+- Naviguer avec un menu interactif.
+
+
+
+## Outils
+
+
 
 Java, Git, GitHub et PowerShell.
 
 
 
-\## Exécution
+## Exécution
 
-Compiler : javac -encoding UTF-8 -d build Main.java
 
-Lancer : java -cp build Main
+
+Compiler le programme :
+
+
+
+```powershell
+
+javac -encoding UTF-8 -d build src/Main.java
+
+```
+
+
+
+Lancer le programme :
+
+
+
+```powershell
+
+java -cp build Main
+
+```
 
 
 
 Les notes sont conservées en mémoire pendant l'exécution.
+
 
